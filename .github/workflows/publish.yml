@@ -6,7 +6,8 @@ name: publish
     types:
       - published
 
-permissions: {}
+permissions:
+  contents: none
 
 jobs:
   build:
